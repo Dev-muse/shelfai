@@ -1,0 +1,10 @@
+# Backend ignores
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.env
